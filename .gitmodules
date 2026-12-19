@@ -1,0 +1,90 @@
+[submodule "01-coding/mattpocock-skills"]
+	path = 01-coding/mattpocock-skills
+	url = https://github.com/mattpocock/skills.git
+[submodule "01-coding/superpowers"]
+	path = 01-coding/superpowers
+	url = https://github.com/obra/superpowers.git
+[submodule "01-coding/ecc"]
+	path = 01-coding/ecc
+	url = https://github.com/affaan-m/ECC.git
+[submodule "01-coding/andrej-karpathy-skills"]
+	path = 01-coding/andrej-karpathy-skills
+	url = https://github.com/multica-ai/andrej-karpathy-skills.git
+[submodule "01-coding/ponytail"]
+	path = 01-coding/ponytail
+	url = https://github.com/DietrichGebert/ponytail.git
+[submodule "01-coding/agent-skills"]
+	path = 01-coding/agent-skills
+	url = https://github.com/addyosmani/agent-skills.git
+[submodule "02-research/graphify"]
+	path = 02-research/graphify
+	url = https://github.com/Graphify-Labs/graphify.git
+[submodule "02-research/agent-reach"]
+	path = 02-research/agent-reach
+	url = https://github.com/Panniantong/Agent-Reach.git
+[submodule "02-research/archify"]
+	path = 02-research/archify
+	url = https://github.com/tt-a1i/archify.git
+[submodule "02-research/understand-anything"]
+	path = 02-research/understand-anything
+	url = https://github.com/KnowifyLab/Understand-Anything.git
+[submodule "02-research/career-ops"]
+	path = 02-research/career-ops
+	url = https://github.com/career-ops-hq/career-ops.git
+[submodule "02-research/last30days-skill"]
+	path = 02-research/last30days-skill
+	url = https://github.com/mvanhorn/last30days-skill.git
+[submodule "03-large-project/gstack"]
+	path = 03-large-project/gstack
+	url = https://github.com/garrytan/gstack.git
+[submodule "03-large-project/caveman"]
+	path = 03-large-project/caveman
+	url = https://github.com/JuliusBrussee/caveman.git
+[submodule "03-large-project/claude-mem"]
+	path = 03-large-project/claude-mem
+	url = https://github.com/thedotmack/claude-mem.git
+[submodule "03-large-project/headroom"]
+	path = 03-large-project/headroom
+	url = https://github.com/headroomlabs-ai/headroom.git
+[submodule "03-large-project/gsd-core"]
+	path = 03-large-project/gsd-core
+	url = https://github.com/open-gsd/gsd-core.git
+[submodule "03-large-project/bmad-method"]
+	path = 03-large-project/bmad-method
+	url = https://github.com/bmad-code-org/BMAD-METHOD.git
+[submodule "04-design/ui-ux-pro-max-skill"]
+	path = 04-design/ui-ux-pro-max-skill
+	url = https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git
+[submodule "04-design/taste-skill"]
+	path = 04-design/taste-skill
+	url = https://github.com/Leonxlnx/taste-skill.git
+[submodule "04-design/impeccable"]
+	path = 04-design/impeccable
+	url = https://github.com/pbakaus/impeccable.git
+[submodule "04-design/ppt-master"]
+	path = 04-design/ppt-master
+	url = https://github.com/hugohe3/ppt-master.git
+[submodule "04-design/diagram-design"]
+	path = 04-design/diagram-design
+	url = https://github.com/cathrynlavery/diagram-design.git
+[submodule "04-design/emil-kowalski-skills"]
+	path = 04-design/emil-kowalski-skills
+	url = https://github.com/emilkowalski/skills.git
+[submodule "05-writing-video/anthropic-skills"]
+	path = 05-writing-video/anthropic-skills
+	url = https://github.com/anthropics/skills.git
+[submodule "05-writing-video/hyperframes"]
+	path = 05-writing-video/hyperframes
+	url = https://github.com/heygen-com/hyperframes.git
+[submodule "05-writing-video/openmontage"]
+	path = 05-writing-video/openmontage
+	url = https://github.com/OpenMontageInc/OpenMontage.git
+[submodule "05-writing-video/humanizer"]
+	path = 05-writing-video/humanizer
+	url = https://github.com/blader/humanizer.git
+[submodule "05-writing-video/i-have-adhd"]
+	path = 05-writing-video/i-have-adhd
+	url = https://github.com/ayghri/i-have-adhd.git
+[submodule "05-writing-video/marketingskills"]
+	path = 05-writing-video/marketingskills
+	url = https://github.com/coreyhaines31/marketingskills.git
